@@ -1,0 +1,68 @@
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  min-height: 68px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.logo {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.email {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.logoutButton {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 9px 16px;
+  color: #374151;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.logoutButton:hover {
+  background-color: #f9fafb;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .userSection {
+    gap: 10px;
+  }
+
+  .email {
+    max-width: 140px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

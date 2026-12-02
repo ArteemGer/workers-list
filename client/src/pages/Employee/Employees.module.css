@@ -1,0 +1,133 @@
+.page {
+  min-height: 100vh;
+  padding: 40px 24px;
+  background-color: #f3f4f6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.pageHeader h1 {
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.pageHeader p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.searchForm {
+  display: flex;
+  flex: 1;
+}
+
+.searchForm input,
+.filters select {
+  min-width: 0;
+  padding: 11px 12px;
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+}
+
+.searchForm input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  outline: none;
+}
+
+.searchForm input:focus,
+.filters select:focus {
+  border-color: #2563eb;
+}
+
+.resetButton {
+  color: #374151;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  padding: 11px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.resetButton:hover {
+  background-color: #f9fafb;
+}
+
+.error {
+  margin-bottom: 16px;
+  color: #dc2626;
+  font-size: 14px;
+}
+.addButton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 11px 18px;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.addButton:hover {
+  background-color: #1d4ed8;
+}
+
+
+@media (max-width: 700px) {
+  .filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .searchForm {
+    flex-direction: column;
+  }
+
+  .filters select {
+    width: 100%;
+  }
+
+  .page {
+    padding: 24px 16px;
+  }
+  .pageHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+}
